@@ -1,0 +1,9 @@
+ultralytics
+faster-whisper
+gTTS
+sounddevice
+scipy
+pygame
+opencv-python
+groq
+python-dotenv
